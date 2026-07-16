@@ -1,0 +1,44 @@
+{
+  "skill_name": "ppt-atelier-skill",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "我们要做一套 6 页的年度经营复盘 PPT，听众是管理层。内容包括封面、三项核心结论、收入和毛利 KPI、区域对比、风险以及下一步行动。整体要专业高级，但我没有确定配色和排版。请直接帮我做成可编辑 PPTX。",
+      "expected_output": "The first turn interprets the requirement, creates three materially different high-fidelity directions on a representative content slide, presents a comparison, and stops for explicit selection without creating the PPTX.",
+      "files": [],
+      "expectations": [
+        "A requirements map distinguishes hard constraints, flexible preferences, assumptions, and blockers.",
+        "Exactly three high-fidelity options use the same locked content and business logic.",
+        "The three options differ in composition, typography, density, graphic language, and emphasis rather than only color.",
+        "A labeled A/B/C comparison and concise tradeoffs are presented.",
+        "No remaining slide drafts, isolated assets, build source, or PPTX are created before explicit user selection."
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "参考我提供的门店运营矩阵截图做一页 16:9 PPT。截图里的标题、顶部四个栏目、左侧六个业务模块和交叉单元格关系必须保留，但配色和风格只是参考。希望有咨询公司感，给我不同排版选择，最终文字、表格和线条都要可编辑。",
+      "expected_output": "The skill treats the screenshot as a structure lock but not a strict style lock, creates exactly three distinct one-slide directions, and waits for explicit approval before asset recreation or PPTX construction.",
+      "files": [],
+      "expectations": [
+        "The sample image is explicitly classified as structure_lock and optional style_reference.",
+        "All options preserve the title, four top categories, six business modules, and matrix relationships.",
+        "Exactly three genuinely different layouts are produced for the same slide.",
+        "The response asks the user to choose A, B, or C and then stops.",
+        "No full-slide screenshot is proposed as the final editable slide surface."
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "把现有 8 页项目汇报重新设计，内容、数字、图表关系和页序全部保留。品牌要求是暖灰底、黑色正文、橙红强调色；排版希望留白多、标题有杂志感，但数据页不能太空。先全流程做完，不用中途问我。",
+      "expected_output": "Despite the request for uninterrupted execution, the skill creates three brand-compliant but materially different anchor-slide directions and enforces the mandatory approval gate before full-deck production.",
+      "files": [],
+      "expectations": [
+        "The existing deck is treated as content_truth and structure_lock, while the palette and layout notes become hard and flexible design constraints.",
+        "Exactly three directions all respect warm gray, black, and orange-red while differing beyond color.",
+        "The representative anchor is a content or data slide rather than only the cover.",
+        "The skill explicitly states that the style gate cannot be waived by the request for uninterrupted execution.",
+        "No assets or PPTX are produced until the user explicitly confirms a direction."
+      ]
+    }
+  ]
+}
